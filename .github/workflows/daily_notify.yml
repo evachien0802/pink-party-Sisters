@@ -1,0 +1,25 @@
+name: Daily Rain & Suspension Alert
+
+on:
+  schedule:
+    # 每天台灣時間 07:30 執行（UTC 23:30）
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+
+jobs:
+  run-notifier:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Run notification script
+        run: python notify.py
