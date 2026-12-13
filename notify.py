@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 # 請在此填入你的 Telegram Bot Token 與 Chat ID
 # （提醒：請務必將 GitHub 儲存庫設為 Private）
 # ==========================================
-TELEGRAM_BOT_TOKEN = "9220213920:AAE5ULzPk1HwZMv_6526opkfQPb5FhIz1Oo"
+TELEGRAM_BOT_TOKEN = "9087867931:AAHRjLcoADVA4MTSyRr9EadxWHRCccqMZc8"
 TELEGRAM_CHAT_ID = "9047591407"
 
 # 指定地點經緯度（範例：新北市板橋區）
